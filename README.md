@@ -20,7 +20,11 @@ A [Claude Code](https://claude.com/claude-code) plugin marketplace for the
 Then install the server binary onto your `PATH`:
 
 ```bash
-sh plugins/c3-lsp/install.sh
+sh plugins/c3-lsp/install.sh          # macOS / Linux / Git Bash / WSL
+```
+
+```powershell
+powershell -ExecutionPolicy Bypass -File plugins\c3-lsp\install.ps1   # Windows
 ```
 
 See [plugins/c3-lsp/README.md](plugins/c3-lsp/README.md) for supported operations,

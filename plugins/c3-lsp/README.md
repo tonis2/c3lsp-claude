@@ -13,14 +13,27 @@ including `.c3l` library dependencies and the C3 standard library.
 
 The plugin launches the server by bare name, so `c3-lsp` must be on your `PATH`.
 
+**macOS / Linux** (also works in Git Bash and WSL on Windows):
+
 ```bash
 sh plugins/c3-lsp/install.sh
 ```
 
-That downloads the right binary for your platform from the
-[latest release](https://github.com/tonis2/lsp/releases), installs it to
-`~/.local/bin/c3-lsp`, and clears the macOS quarantine flag. Override with
-`INSTALL_DIR=/usr/local/bin` or pin a release with `VERSION=v0.2.2`.
+Override the destination with `INSTALL_DIR=/usr/local/bin` or pin a release with
+`VERSION=v0.2.2`.
+
+**Windows** (PowerShell):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File plugins\c3-lsp\install.ps1
+```
+
+Accepts `-InstallDir <dir>` and `-Version v0.2.2`, and adds the install
+directory to your user `PATH` if it isn't already there.
+
+Both scripts download the right binary for your platform from the
+[latest release](https://github.com/tonis2/lsp/releases) and install it to
+`~/.local/bin` as `c3-lsp`; on macOS the quarantine flag is cleared too.
 
 To install by hand instead: download the `c3-lsp-<os>-<arch>.zip` asset, unzip it,
 rename the `lsp` binary to `c3-lsp`, and put it somewhere on your `PATH`.
