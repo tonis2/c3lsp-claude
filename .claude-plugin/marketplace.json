@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "c3-local",
+  "name": "c3lsp-claude",
   "description": "Claude Code plugins for the C3 programming language",
   "owner": {
     "name": "tonis",
@@ -15,7 +15,7 @@
         "name": "tonis"
       },
       "homepage": "https://github.com/tonis2/lsp",
-      "repository": "https://github.com/tonis2/lsp",
+      "repository": "https://github.com/tonis2/c3lsp-claude",
       "license": "Apache-2.0",
       "keywords": [
         "c3",

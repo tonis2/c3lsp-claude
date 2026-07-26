@@ -12,8 +12,8 @@ A [Claude Code](https://claude.com/claude-code) plugin marketplace for the
 ## Usage
 
 ```
-/plugin marketplace add tonis2/lsp
-/plugin install c3-lsp@c3-local
+/plugin marketplace add tonis2/c3lsp-claude
+/plugin install c3-lsp@c3lsp-claude
 /reload-plugins
 ```
 
