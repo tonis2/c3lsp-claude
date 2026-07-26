@@ -1,0 +1,43 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "c3-local",
+  "description": "Claude Code plugins for the C3 programming language",
+  "owner": {
+    "name": "tonis",
+    "email": "tonis.anton18@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "c3-lsp",
+      "description": "C3 language server for code intelligence (go-to-definition, hover, references, document symbols)",
+      "version": "0.2.2",
+      "author": {
+        "name": "tonis"
+      },
+      "homepage": "https://github.com/tonis2/lsp",
+      "repository": "https://github.com/tonis2/lsp",
+      "license": "MIT",
+      "keywords": [
+        "c3",
+        "lsp",
+        "language-server"
+      ],
+      "source": "./plugins/c3-lsp",
+      "category": "development",
+      "strict": false,
+      "lspServers": {
+        "c3-lsp": {
+          "command": "c3-lsp",
+          "extensionToLanguage": {
+            ".c3": "c3",
+            ".c3i": "c3"
+          },
+          "transport": "stdio",
+          "startupTimeout": 60000,
+          "restartOnCrash": true,
+          "maxRestarts": 3
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "c3-lsp",
+  "description": "C3 language server (tonis2/lsp) for code intelligence",
+  "version": "0.2.2",
+  "author": {
+    "name": "tonis"
+  }
+}

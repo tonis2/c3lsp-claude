@@ -1,0 +1,13 @@
+{
+  "c3-lsp": {
+    "command": "c3-lsp",
+    "extensionToLanguage": {
+      ".c3": "c3",
+      ".c3i": "c3"
+    },
+    "transport": "stdio",
+    "startupTimeout": 60000,
+    "restartOnCrash": true,
+    "maxRestarts": 3
+  }
+}
