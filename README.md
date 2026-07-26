@@ -28,4 +28,4 @@ manual installation, and troubleshooting.
 
 ## License
 
-MIT
+Apache-2.0

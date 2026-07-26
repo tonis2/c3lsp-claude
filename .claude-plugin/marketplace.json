@@ -16,7 +16,7 @@
       },
       "homepage": "https://github.com/tonis2/lsp",
       "repository": "https://github.com/tonis2/lsp",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "keywords": [
         "c3",
         "lsp",
